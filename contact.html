@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Contact | A.V. Sai Charan — Get in Touch</title>
+  <meta name="description" content="Contact A.V. Sai Charan in Undavalli, Guntur, Andhra Pradesh via GitHub, LinkedIn, or the WCAG-accessible contact form.">
+  <meta name="keywords" content="Contact A.V. Sai Charan, VVIT CSE Student Contact, Accessible Contact Form, Guntur Andhra Pradesh">
+  <meta name="author" content="A.V. Sai Charan">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://saicharan0127.github.io/portfolio/contact.html">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | A.V. Sai Charan">
+  <meta property="og:description" content="Connect with A.V. Sai Charan via GitHub, LinkedIn, or an accessible semantic HTML5 contact form.">
+  <meta property="og:url" content="https://saicharan0127.github.io/portfolio/contact.html">
+  <meta property="og:site_name" content="A.V. Sai Charan Portfolio">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:image" content="images/profile.jpg">
+  <meta property="og:image:alt" content="Portrait illustration of A.V. Sai Charan">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact A.V. Sai Charan",
+    "url": "https://saicharan0127.github.io/portfolio/contact.html",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "A.V. Sai Charan",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Undavalli, Guntur",
+        "addressRegion": "Andhra Pradesh",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/Saicharan0127",
+        "https://www.linkedin.com/in/ankati-venkata-sai-charan-19800834a/"
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-badge" aria-hidden="true">SC</span>
+        <span>A.V. Sai Charan</span>
+      </a>
+
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to dark theme">
+        <span aria-hidden="true">&#9680;</span>
+        <span data-theme-label>Dark Mode</span>
+      </button>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+        <span aria-hidden="true">&#9776;</span>
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-menu" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <section class="page-section" aria-labelledby="contact-heading">
+      <header class="section-header">
+        <span class="eyebrow">Connect &amp; Collaborate</span>
+        <h1 id="contact-heading">Contact Information &amp; Message Form</h1>
+        <p class="lead">
+          Reach out for academic collaborations, internships, or web engineering discussions.
+          Fields marked with <span class="required-mark" aria-hidden="true">*</span> are required.
+        </p>
+      </header>
+
+      <div class="content-with-aside">
+        <article class="card" aria-labelledby="form-heading">
+          <h2 id="form-heading">Send a Message</h2>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+          <form id="contact-form" class="contact-form" novalidate aria-labelledby="form-heading">
+            <div class="form-field">
+              <label class="form-label" for="full-name">
+                Full Name <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <p id="full-name-hint" class="form-hint">Enter your first and last name (minimum 2 characters).</p>
+              <input
+                class="form-control"
+                type="text"
+                id="full-name"
+                name="fullName"
+                autocomplete="name"
+                required
+                aria-describedby="full-name-hint full-name-error"
+              >
+              <p id="full-name-error" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="email">
+                Email Address <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <p id="email-hint" class="form-hint">Example: name@example.com</p>
+              <input
+                class="form-control"
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-hint email-error"
+              >
+              <p id="email-error" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="subject">
+                Subject <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <p id="subject-hint" class="form-hint">Briefly state the topic of your inquiry (minimum 3 characters).</p>
+              <input
+                class="form-control"
+                type="text"
+                id="subject"
+                name="subject"
+                required
+                aria-describedby="subject-hint subject-error"
+              >
+              <p id="subject-error" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="message">
+                Message <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <p id="message-hint" class="form-hint">Share your message details (minimum 10 characters).</p>
+              <textarea
+                class="form-control"
+                id="message"
+                name="message"
+                rows="5"
+                required
+                aria-describedby="message-hint message-error"
+              ></textarea>
+              <p id="message-error" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </article>
+
+        <aside class="info-aside" aria-labelledby="direct-contact-heading">
+          <h2 id="direct-contact-heading">Direct Contact Details</h2>
+          <address class="contact-address">
+            <p><strong>Name:</strong> A.V. Sai Charan</p>
+            <p><strong>College:</strong> VVIT (Vasireddy Venkatadri Institute of Technology)</p>
+            <p><strong>Location:</strong> Undavalli, Guntur, Andhra Pradesh, India</p>
+            <p>
+              <strong>Email (Placeholder):</strong>
+              <a href="mailto:saicharan.placeholder@example.com">saicharan.placeholder@example.com</a>
+            </p>
+            <p>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/Saicharan0127" target="_blank" rel="noopener noreferrer">
+                https://github.com/Saicharan0127
+              </a>
+            </p>
+            <p>
+              <strong>LinkedIn:</strong>
+              <a href="https://www.linkedin.com/in/ankati-venkata-sai-charan-19800834a/" target="_blank" rel="noopener noreferrer">
+                Ankati Venkata Sai Charan
+              </a>
+            </p>
+          </address>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <address class="contact-address">
+        <strong>A.V. Sai Charan</strong> &middot; Undavalli, Guntur, Andhra Pradesh, India
+      </address>
+
+      <nav aria-label="Footer and social links">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li>
+            <a href="https://github.com/Saicharan0127" target="_blank" rel="noopener noreferrer">
+              GitHub Profile
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/ankati-venkata-sai-charan-19800834a/" target="_blank" rel="noopener noreferrer">
+              LinkedIn Profile
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <p class="footer-copy">
+        &copy; 2026 A.V. Sai Charan. Built with semantic HTML5, CSS3, and Vanilla JavaScript.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
